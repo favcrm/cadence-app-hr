@@ -13,11 +13,11 @@ listing:
   tags: [hr, leave, claims, payroll, recruiting]
   publisher:
     name: Cadence
-  about: HR keeps your team directory, policies, leave, expense claims, monthly payroll, attendance and recruiting. Leave balances are a ledger; payroll computes MPF in the screen and can post to the Accounting app. Staff linked to their employee record use their own view to request leave, submit claims and clock in and out (time only), seeing only their own records. The owner decides every request, claim and payroll run. The chat agent answers policy questions with the policy title and date and stages drafts; it never approves or computes pay. No identity number, bank or medical data is stored.
+  about: HR keeps your team directory, policies, leave, expense claims, monthly payroll, attendance and recruiting. Leave balances run as a ledger; payroll calculates MPF in-app and can post to Accounting. Staff linked to their employee record get their own view to request leave, submit claims and clock in and out (time only), seeing only their own records. The owner approves every request, claim and payroll run. The assistant answers policy questions citing the title and date and stages drafts; it never approves or calculates pay. No ID number, bank or medical data is stored.
   can:
     - Keep employees, policies, openings and candidates; answer a policy question with its title and date
-    - Queue leave and claims for the owner; leave balances are a ledger the agent reads like the screen
-    - Run monthly payroll with MPF computed by tested code; post approved runs and claims to Accounting
+    - Queue leave and claims for owner approval, with leave balances tracked in an accurate ledger
+    - Run monthly payroll with built-in MPF calculation; post approved runs and claims to Accounting
     - Staff request leave, submit claims and clock in from their phone, seeing only their own records
     - Draft a short welcome note for a new employee from facts you paste (text only; it sends nothing)
   screenshots: []
@@ -30,6 +30,29 @@ listing:
       - Monthly salaries, MPF exemption flags, payroll runs with each employee's pay and MPF, and MPF rate rows
       - Candidates for your job openings, including names, contact details and the text of their CVs, who are not your employees
     personal: true
+  i18n:
+    zh-HK:
+      title: 人力資源
+      tagline: 管理團隊、請假、報銷、計糧及招聘，全程由你審批把關
+      summary: 集中管理員工名冊、公司政策、請假、開支報銷、強積金計糧、考勤打卡及招聘；員工可使用專屬介面請假、報銷與打卡，助理擬寫的每項變更均須經擁有人審批。
+      about: 人力資源在工作區內備存你的團隊名冊、公司政策、請假、開支報銷、每月計糧、考勤及招聘資料。假期結餘以獨立賬本記錄；計糧功能會在系統內計算強積金，並可將核准紀錄過賬至會計賬務應用程式。已連結員工檔案的同事可使用專屬介面提交請假、報銷及打卡（僅記錄時間），且只可查閱本人紀錄。所有申請、報銷及計糧均由工作區擁有人決定。對話助理可引述政策標題與日期回答查詢並擬寫草稿，但絕不會代為審批或計算薪金。系統不會儲存身份證號碼、銀行賬戶或醫療資料。
+      can:
+        - 管理員工名冊、公司政策、職位空缺與應徵者；引述政策標題與日期回答查詢
+        - 為擁有人整理待審批的請假與報銷；假期結餘以獨立賬本準確記錄
+        - 以經核證的邏輯計算強積金並執行月度計糧；將核准計糧與報銷過賬至會計
+        - 讓員工透過手機或專屬介面請假、報銷及打卡，且只可查閱個人紀錄
+        - 根據你貼上的資料為新同事草擬簡短歡迎信（純文字草稿，不會對外發送）
+    zh-TW:
+      title: 人力資源
+      tagline: 管理團隊、請假、報銷、計薪與招聘，全程由你審核把關
+      summary: 集中管理員工名冊、公司政策、請假、費用報銷、強積金計薪、出勤打卡與招募；員工可使用專屬介面請假、報銷及打卡，助理擬寫的每項變更皆須經負責人核准。
+      about: 人力資源在工作區內維護你的團隊名冊、公司政策、請假、費用報銷、每月計薪、出勤與招募資料。假別餘額以獨立帳本記錄；計薪功能會在系統內計算強積金，並可將核准紀錄過帳至會計帳務應用程式。已連結員工檔案的成員可使用專屬介面提出請假、報銷與打卡（僅記錄時間），且僅能檢視個人紀錄。所有申請、報銷與計薪皆由工作區負責人核定。對話助理可引述政策標題與日期回答問題並擬寫草稿，但絕不代為核准或計算薪資。系統不儲存身分證號、銀行帳戶或醫療資料。
+      can:
+        - 維護員工名冊、公司政策、職缺與應徵者；引述政策標題與日期回答問題
+        - 為負責人彙整待核准的請假與報銷；假別餘額以獨立帳本準確記錄
+        - 以內建驗證邏輯計算強積金並執行每月計薪；將核准計薪與報銷過帳至會計
+        - 讓員工從手機或專屬介面請假、提交報銷與打卡，且僅能檢視個人紀錄
+        - 依據你貼上的資料為新進同仁草擬簡短歡迎信（純文字草稿，不會對外寄送）
 ---
 
 # HR — people, policies, leave, claims and recruiting
